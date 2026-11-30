@@ -1,0 +1,6 @@
+{
+  "name": "PAPER2PATH AI",
+  "description": "From Documents to Decisions. From Confusion to Action. Helping citizens understand government letters and know their next step.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

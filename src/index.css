@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Malayalam", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Malayalam", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F6FAF7;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #ECF4EE;
+  --color-surface-muted: #E1EDE5;
+  --color-ink: #13251B;
+  --color-ink-secondary: #3E5648;
+  --color-ink-muted: #5C7365;
+  --color-accent: #166534;
+  --color-accent-hover: #14532D;
+  --color-accent-soft: #DCFCE7;
+  --color-border-hairline: #D4E4D9;
+  --color-warning-surface: #FEF7E6;
+  --color-warning-border: #E9C77A;
+  --color-warning-ink: #854D0E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-offset: 2px;
+  }
+
+  :focus-visible {
+    outline: 3px solid #166534;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
